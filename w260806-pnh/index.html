@@ -26,14 +26,14 @@ body{align-items:flex-end;padding-bottom:6vh;box-sizing:border-box}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 }
 .env{position:relative;width:min(440px, 92vw, 84vh);aspect-ratio:10/7;cursor:pointer;touch-action:manipulation;perspective:1300px;-webkit-tap-highlight-color:transparent}
-.body{position:absolute;top:0;left:0;width:100%;height:100%;background:#f2e3cf;border-radius:10px;box-shadow:0 16px 34px rgba(0,0,0,.28);z-index:1}
+.body{position:absolute;top:0;left:0;width:100%;height:100%;background:#d1cff2;border-radius:10px;box-shadow:0 16px 34px rgba(0,0,0,.28);z-index:1}
 .paper{position:absolute;left:7%;width:86%;top:5%;height:88%;box-sizing:border-box;z-index:2;background:#fff;padding:2.5%;box-shadow:0 6px 18px rgba(0,0,0,.18);will-change:transform;transition:transform .85s cubic-bezier(.25,.8,.3,1)}
 .pwrap{width:100%;height:100%;overflow:hidden}
 .pwrap img{width:100%;height:100%;object-fit:cover;display:block}
 .env.up .paper{transform:translateY(-72%)}
 .env.front .paper{transform:translateY(-72%) scale(1.12);z-index:6}
-.pocket{position:absolute;top:0;left:0;width:100%;height:100%;z-index:3;background:linear-gradient(180deg,#dccfbc,#f2e3cf);border-radius:10px;clip-path:polygon(0 0,50% 50%,100% 0,100% 100%,0 100%)}
-.flap{position:absolute;top:0;left:0;width:100%;height:56%;z-index:4;background:#c9bcac;clip-path:polygon(0 0,100% 0,50% 96%);transform-origin:top center;will-change:transform;transition:transform .7s cubic-bezier(.3,.7,.3,1);border-radius:10px 10px 0 0}
+.pocket{position:absolute;top:0;left:0;width:100%;height:100%;z-index:3;background:linear-gradient(180deg,#bebcdc,#d1cff2);border-radius:10px;clip-path:polygon(0 0,50% 50%,100% 0,100% 100%,0 100%)}
+.flap{position:absolute;top:0;left:0;width:100%;height:56%;z-index:4;background:#adacc9;clip-path:polygon(0 0,100% 0,50% 96%);transform-origin:top center;will-change:transform;transition:transform .7s cubic-bezier(.3,.7,.3,1);border-radius:10px 10px 0 0}
 .env.open .flap{transform:rotateX(-178deg)}
 .env.up .flap{z-index:1}
 .seal{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);width:21%;z-index:5;aspect-ratio:1;border-radius:50%;overflow:hidden;transition:transform .35s ease .6s,opacity .35s ease .6s;will-change:transform,opacity;pointer-events:none}
